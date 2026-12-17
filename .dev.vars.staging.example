@@ -1,0 +1,17 @@
+# Template secret untuk staging. Salin ke .dev.vars.staging (gitignored), isi dari Twilio Console,
+# jalankan preflight, lalu kirim tiap baris dengan `wrangler secret put <NAMA> --env staging`.
+# JANGAN commit file yang sudah berisi nilai asli.
+#
+#   node scripts/twilio-preflight.ts --env staging --secrets .dev.vars.staging
+#
+# Bangkitkan token acak sendiri, misalnya: openssl rand -hex 32
+ADMIN_TOKEN=REPLACE_WITH_64_HEX_CHARS
+WS_TOKEN_SECRET=REPLACE_WITH_64_HEX_CHARS
+# Twilio Console → Account → Account info (Account SID dan Auth Token)
+TWILIO_ACCOUNT_SID=REPLACE_ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_AUTH_TOKEN=REPLACE_32_HEX_AUTH_TOKEN
+# Twilio Console → Account → API keys & tokens → Create API key (Standard)
+TWILIO_API_KEY_SID=REPLACE_SKxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_API_KEY_SECRET=REPLACE_API_KEY_SECRET
+# Opsional, hanya kalau LLM_MODE=gemini dan DEMO_MODE=true (data sintetis)
+GEMINI_API_KEY=

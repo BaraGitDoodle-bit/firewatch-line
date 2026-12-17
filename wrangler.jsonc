@@ -1,0 +1,115 @@
+{
+  // FireWatch Line — Cloudflare Workers + Durable Objects + D1.
+  // Ganti database_id dengan hasil `wrangler d1 create firewatch-<env>` sebelum deploy.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "firewatch-line",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "firewatch-local",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "PERMIT_SCHEDULER", "class_name": "PermitScheduler" },
+      { "name": "CALL_SESSION", "class_name": "CallSession" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PermitScheduler", "CallSession"] }],
+
+  // Default = lokal / simulator. Secret (TWILIO_*, GEMINI_API_KEY, ADMIN_TOKEN, WS_TOKEN_SECRET)
+  // diisi lewat .dev.vars (lokal) atau `wrangler secret put --env <env>`.
+  "vars": {
+    "ENVIRONMENT": "local",
+    "PUBLIC_BASE_URL": "http://localhost:8787",
+    "TELEPHONY_MODE": "sim",
+    "TWILIO_FROM_NUMBER": "+15005550006",
+    "DEMO_MODE": "true",
+    "LLM_MODE": "off",
+    "GEMINI_MODEL": "",
+    "LLM_DAILY_LIMIT": "15",
+    "ALLOWED_PREFIXES": "+62",
+    "MAX_ACTIVE_PERMITS": "5",
+    "MAX_CALLS_PER_DAY": "60",
+    "RETRY_DELAY_SECONDS": "60",
+    "TTS_PROVIDER": "",
+    "TTS_VOICE": "",
+    "VOICE_MODE": "relay"
+  },
+
+  "env": {
+    "staging": {
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "firewatch-staging",
+          "database_id": "REPLACE_WITH_STAGING_D1_ID",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "durable_objects": {
+        "bindings": [
+          { "name": "PERMIT_SCHEDULER", "class_name": "PermitScheduler" },
+          { "name": "CALL_SESSION", "class_name": "CallSession" }
+        ]
+      },
+      "vars": {
+        "ENVIRONMENT": "staging",
+        "PUBLIC_BASE_URL": "https://firewatch-line-staging.REPLACE.workers.dev",
+        "TELEPHONY_MODE": "twilio",
+        "TWILIO_FROM_NUMBER": "+1REPLACE",
+        "DEMO_MODE": "true",
+        "LLM_MODE": "off",
+        "GEMINI_MODEL": "",
+        "LLM_DAILY_LIMIT": "15",
+        "ALLOWED_PREFIXES": "+62",
+        "MAX_ACTIVE_PERMITS": "5",
+        "MAX_CALLS_PER_DAY": "60",
+        "RETRY_DELAY_SECONDS": "60",
+        "TTS_PROVIDER": "",
+        "TTS_VOICE": "",
+        "VOICE_MODE": "relay"
+      }
+    },
+    "production": {
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "firewatch-production",
+          "database_id": "REPLACE_WITH_PRODUCTION_D1_ID",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "durable_objects": {
+        "bindings": [
+          { "name": "PERMIT_SCHEDULER", "class_name": "PermitScheduler" },
+          { "name": "CALL_SESSION", "class_name": "CallSession" }
+        ]
+      },
+      "vars": {
+        "ENVIRONMENT": "production",
+        "PUBLIC_BASE_URL": "https://firewatch-line.REPLACE.workers.dev",
+        "TELEPHONY_MODE": "twilio",
+        "TWILIO_FROM_NUMBER": "+1REPLACE",
+        "DEMO_MODE": "true",
+        "LLM_MODE": "off",
+        "GEMINI_MODEL": "",
+        "LLM_DAILY_LIMIT": "15",
+        "ALLOWED_PREFIXES": "+62",
+        "MAX_ACTIVE_PERMITS": "5",
+        "MAX_CALLS_PER_DAY": "60",
+        "RETRY_DELAY_SECONDS": "60",
+        "TTS_PROVIDER": "",
+        "TTS_VOICE": "",
+        "VOICE_MODE": "relay"
+      }
+    }
+  }
+}

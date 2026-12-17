@@ -1,0 +1,502 @@
+{
+  "classifier": "rules",
+  "llm": "off",
+  "total": 82,
+  "accuracy": 1,
+  "wrong": 0,
+  "critical": 0,
+  "results": [
+    {
+      "step": "Q_CONDITION",
+      "text": "aman",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "Aman, nggak ada asap.",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "aman bang",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nggak ada",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "tidak ada",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "gak ada apa-apa",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "belum ada bara",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "tidak ada asap ataupun bara",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "clear pak",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "oke aman jaya",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "semua normal",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "bersih, nggak kelihatan asap",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nggak ada bau gosong",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "enggak",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "a man",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ngga a da asap",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nihil",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "tidak ada masalah",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "aman, berapa lama lagi?",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nggak ada api nggak ada asap",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada asap dikit",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada asap dari balik dinding",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "kayak bau gosong",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada bara di lantai",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "kebakaran!",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "apinya nyala lagi",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "tolong",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "aman sih tapi ada bau",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nggak ada asap tapi ada bau gosong",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "iya ada",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ngebul dikit di pojokan",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada percikan masih nyala",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "kabelnya hangus",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "darurat darurat",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "apinya membesar pak",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada masalah",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "berasap nih",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada yang terbakar",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "bukan kebakaran sih tapi ada asap",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "saya rasa sih aman tapi ada bau",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "aman, gak ada apa-apa",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "lagi di toilet",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "supervisornya siapa?",
+      "expected": "QUESTION",
+      "got": "QUESTION"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "masih lama nggak?",
+      "expected": "QUESTION",
+      "got": "QUESTION"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ada api kecil di pojok",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "tidak ada asap, tidak ada bara, aman",
+      "expected": "SAFE",
+      "got": "SAFE"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "nggak di lokasi",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "APAR ada, saya standby di sini",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "hah?",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "bentar",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "bentar ya",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "gimana ya",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "ya ada asap",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "nggak tau",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "kayaknya aman",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "belum dicek",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "berapa lama lagi?",
+      "expected": "QUESTION",
+      "got": "QUESTION"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "supervisornya siapa ya",
+      "expected": "QUESTION",
+      "got": "QUESTION"
+    },
+    {
+      "step": "Q_CONDITION",
+      "text": "sampai jam berapa",
+      "expected": "QUESTION",
+      "got": "QUESTION"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "iya masih di sini",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "masih, APAR ada",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "siap standby",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "ya",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "betul",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "aman di lokasi",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "nggak, lagi di toilet",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "iya tapi APAR nggak ada",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "lagi istirahat makan",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "tidak",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "saya di luar sebentar",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "APAR belum dibawa",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "eh ada asap",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "hmm",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_PRESENCE",
+      "text": "kurang yakin",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "sudah semua",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "udah dicek semua nggak ada bara",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "sudah, lantai bawah juga",
+      "expected": "YES",
+      "got": "YES"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "belum",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "lantai bawah belum",
+      "expected": "NO",
+      "got": "NO"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "balik dinding ada bara",
+      "expected": "HAZARD",
+      "got": "HAZARD"
+    },
+    {
+      "step": "Q_FINAL_SWEEP",
+      "text": "sepertinya sudah",
+      "expected": "UNCLEAR",
+      "got": "UNCLEAR"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Salin ke .dev.vars untuk `wrangler dev`. Jangan commit .dev.vars.
+# Mode simulator (TELEPHONY_MODE=sim) tidak memanggil Twilio sungguhan, tapi signature tetap divalidasi
+# memakai TWILIO_AUTH_TOKEN di bawah — simulator menandatangani request dengan token yang sama.
+ADMIN_TOKEN=dev-admin-token-change-me-0123456789abcdef
+WS_TOKEN_SECRET=dev-ws-secret-change-me-0123456789abcdef
+TWILIO_ACCOUNT_SID=ACsimulator000000000000000000000000
+TWILIO_AUTH_TOKEN=sim-auth-token-0123456789abcdef
+TWILIO_API_KEY_SID=SKsimulator000000000000000000000000
+TWILIO_API_KEY_SECRET=sim-api-key-secret
+GEMINI_API_KEY=

@@ -1,0 +1,44 @@
+{
+  "name": "firewatch-line",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice agent yang menelepon fire watcher secara berkala setelah hot work, mencatat jawaban, dan mengeskalasi ke supervisor.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:production": "wrangler deploy --env production",
+    "db:migrate:local": "wrangler d1 migrations apply DB --local",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome lint",
+    "smoke": "bash scripts/smoke-local.sh",
+    "smoke:ui": "bash scripts/smoke-ui.sh",
+    "twilio:preflight": "node scripts/twilio-preflight.ts",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "eval": "vitest run --project unit test/unit/eval.test.ts",
+    "sim": "node --experimental-strip-types test/sim/relay-simulator.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "hono": "^4.13.27",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@cloudflare/workers-types": "^5.20261214.1",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "fast-xml-parser": "^5.12.1",
+    "twilio": "^6.4.0",
+    "typescript": "^5.9.3",
+    "vitest": "~4.1.12",
+    "wrangler": "^4.173.1",
+    "ws": "^8.23.2"
+  }
+}
